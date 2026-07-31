@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>김영경의 지도</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <p class="header-label">나를 소개하는 웹 지도</p>
+      <h1>김영경 <span>의 공간 이야기</span></h1>
+      <p class="header-desc">
+        부산에서 자란 지리교사 김영경의 학교, 직장, 연수, 그리고 이번 주말과 다음 주의 여정을
+        지도 위에 담았습니다. 이모지 마커를 클릭하면 각 장소의 소개를 볼 수 있어요.
+      </p>
+    </div>
+  </header>
+
+  <main class="main">
+    <aside class="sidebar">
+      <h2>장소 목록</h2>
+      <ul id="place-list" class="place-list"></ul>
+    </aside>
+    <div id="map" class="map"></div>
+  </main>
+
+  <footer class="footer">
+    <p>Leaflet · OpenStreetMap</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
